@@ -1,4 +1,4 @@
-Iris is capable of generating a report at completion, and sending it via email to desired recipients. This is done by [editing the config file](https://github.com/mozilla/iris/wiki/Generating-email-reports#editing-the-config-file) to add your specific user credentials, and [running Iris with a specific command-line argument](https://github.com/mozilla/iris/wiki/Generating-email-reports#reporting-results).
+Iris is capable of generating a report at completion, and sending it via email to desired recipients. This is done by [editing the config file](https://github.com/mozilla/iris_old/wiki/Generating-email-reports#editing-the-config-file) to add your specific user credentials, and [running Iris with a specific command-line argument](https://github.com/mozilla/iris_old/wiki/Generating-email-reports#reporting-results).
 
 
 **Email report example:**
