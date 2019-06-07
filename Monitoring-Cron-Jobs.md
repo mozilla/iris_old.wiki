@@ -1,4 +1,4 @@
-An Iris run can be tracked through our cron job setup that executes all the Iris tests everyday at 5:30 PM GMT+2 time and can be analyzed through our [email report](https://github.com/mozilla/iris/wiki/Generating-email-reports).
+An Iris run can be tracked through our cron job setup that executes all the Iris tests everyday at 5:30 PM GMT+2 time and can be analyzed through our [email report](https://github.com/mozilla/iris_old/wiki/Generating-email-reports).
 
 ## Tracking tests
 
