@@ -1,4 +1,4 @@
-The `master` branch contains the latest stable version of the project. During the week, all check-ins are made to an intermediate branch called `dev`. On Fridays, we [merge](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process) `dev` to `master`. The `dev` branch is the only branch that is allowed to merge directly to `master`.
+The `master` branch contains the latest stable version of the project. During the week, all check-ins are made to an intermediate branch called `dev`. On Fridays, we [merge](https://github.com/mozilla/iris_old/wiki/Sheriff-and-merge-process) `dev` to `master`. The `dev` branch is the only branch that is allowed to merge directly to `master`.
 
 **Some other conventions:**<br>
 * All work in Iris is tracked via GitHub issues. No code is checked in without one. 
