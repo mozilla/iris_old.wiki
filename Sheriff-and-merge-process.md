@@ -1,5 +1,5 @@
-Once code has been approved by a reviewer, the [sheriff](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process#sheriff-process
-) on duty can perform a merge into the `dev` branch. No branches will be approved for [merge](https://github.com/mozilla/iris/wiki/Sheriff-and-merge-process#merge-process) into `dev` without the sheriff's approval.
+Once code has been approved by a reviewer, the [sheriff](https://github.com/mozilla/iris_old/wiki/Sheriff-and-merge-process#sheriff-process
+) on duty can perform a merge into the `dev` branch. No branches will be approved for [merge](https://github.com/mozilla/iris_old/wiki/Sheriff-and-merge-process#merge-process) into `dev` without the sheriff's approval.
 
 <hr>
 
