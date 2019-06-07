@@ -20,7 +20,7 @@ git checkout -b issue_2002
 4. Do your work.
 5. When you are finished, rebase to the upstream `dev` branch to minimize merge problems.<br>
 **Note:**<br>We generally rebase commits rather than squash them, to retain original authorship information. If you have multiple commits that you want to eliminate, be sure to clean those up before final submission.
-6. Request a review by creating a pull request against the `dev` branch. Specify the type of review you'd like. [See below for important information about code review](https://github.com/mozilla/iris/wiki/Developer-workflow#code-review).
+6. Request a review by creating a pull request against the `dev` branch. Specify the type of review you'd like. [See below for important information about code review](https://github.com/mozilla/iris_old/wiki/Developer-workflow#code-review).
 7. Once approved, your code will be landed by the sheriff on duty.
 8. Issues are generally closed on Fridays when we merge.
  
