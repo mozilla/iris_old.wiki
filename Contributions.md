@@ -23,4 +23,4 @@ First, what are you interested in?
   * Our project is evolving and could be improved by Python enthusiasts. If you see parts of the project that could use attention, please get in touch and we will put you to work.
 
 
-[**Contact us**](https://github.com/mozilla/iris/wiki/Communicating-with-the-Iris-team) if you'd like to get involved.   👀
+[**Contact us**](https://github.com/mozilla/iris_old/wiki/Communicating-with-the-Iris-team) if you'd like to get involved.   👀
