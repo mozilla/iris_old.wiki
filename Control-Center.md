@@ -1,10 +1,10 @@
 The Control Center is a web-driven interface that launches by default upon invoking Iris. It serves two main purposes:
 
-1. [View past runs.](https://github.com/mozilla/iris/wiki/Control-Center#to-view-past-runs)
+1. [View past runs.](https://github.com/mozilla/iris_old/wiki/Control-Center#to-view-past-runs)
    * The index page contains a list of past runs with basic information, and a link to a detailed run page.
    * The run page provides all of the metadata of a given run, as well as details of each executed test. This can be used to debug a failed run, as the page provides links to debug images, console logging, and other saved output.
 
-2. [Configure and launch a new run.](https://github.com/mozilla/iris/wiki/Control-Center#to-launch-a-new-run)
+2. [Configure and launch a new run.](https://github.com/mozilla/iris_old/wiki/Control-Center#to-launch-a-new-run)
    * A list of all tests is provided, with the ability to enable/disable tests on a package or individual basis. 
    * Desired characteristics of the test build, such as channel and locale, can be chosen, as well other runtime parameters. 
 
