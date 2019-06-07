@@ -19,7 +19,7 @@ Iris follows fairly standard conventions with regard to code. The most obvious i
   * Underscores in place of spaces
   * Contain no other alphanumeric characters (aside from file extension)
 * Image file names
-  * Similar to Python files, with [additional rules for PNGs](https://github.com/mozilla/iris/wiki/Creating-images#capturing-images)
+  * Similar to Python files, with [additional rules for PNGs](https://github.com/mozilla/iris_old/wiki/Creating-images#capturing-images)
 * JavaScript, bash, and other file types
   * TBD
 
