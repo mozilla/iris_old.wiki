@@ -1,6 +1,6 @@
 Iris searches for images on the screen. These images are captured by test case authors and developers beforehand. During a test run, core APIs such as `exists`, `wait`, and `wait_vanish` use these images to confirm their on-screen presence, or lack thereof.
 
-There are two main considerations to be taken for these images: [image capture](https://github.com/mozilla/iris/wiki/Creating-images#capturing-images) and [pattern creation](https://github.com/mozilla/iris/wiki/Creating-images#creating-patterns).
+There are two main considerations to be taken for these images: [image capture](https://github.com/mozilla/iris_old/wiki/Creating-images#capturing-images) and [pattern creation](https://github.com/mozilla/iris_old/wiki/Creating-images#creating-patterns).
 
 <hr>
 
