@@ -3,7 +3,7 @@ Iris can be invoked in several ways, depending on your workflow.
 **One important note:**
 <br>Running Iris on your primary machine can be very risky, as it takes over keyboard and mouse input while active. In addition, if Iris detects an open instance of Firefox on screen, this may interfere with core Iris logic and cause it to fail. If you develop or deploy Iris, be aware of this and close any active applications.
 
-For all use cases below, follow the instructions in the [setup](https://github.com/mozilla/iris/wiki/Setup) document to enable the virtualenv, i.e.: 
+For all use cases below, follow the instructions in the [setup](https://github.com/mozilla/iris_old/wiki/Setup) document to enable the virtualenv, i.e.: 
 ```
 pipenv install
 pipenv shell
@@ -13,8 +13,8 @@ iris [args]
 <hr>
 
 ### **Developing Iris**
-   * You can use the [Control Center](https://github.com/mozilla/iris/wiki/Control-Center) to configure Iris in a visual manner. This is done by default when invoking `iris`. 
-   * You can use [command-line arguments](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start) for more low-level control over Iris. This will cause Iris to skip the Control Center and immediately run tests.
+   * You can use the [Control Center](https://github.com/mozilla/iris_old/wiki/Control-Center) to configure Iris in a visual manner. This is done by default when invoking `iris`. 
+   * You can use [command-line arguments](https://github.com/mozilla/iris_old/wiki/Command-Line-Arguments:-Quick-Start) for more low-level control over Iris. This will cause Iris to skip the Control Center and immediately run tests.
 
 <hr>
 
@@ -25,14 +25,14 @@ iris [args]
 <hr>
 
 ### **Email and Test Rail reporting**
-   * Iris can be made to [report results to an email address](https://github.com/mozilla/iris/wiki/Generating-email-reports).
-   * Test cases in Iris are mapped to Test Rail IDs. To configure Iris to create and update a Test Rail run, edit the `config.ini` file in the root of the Iris repo and search for the section `[Test_rail]`. Enter in your own username, password, and URL. Please note that this is your personal, private information, and as such, this file is not intended to be put in a public repo. To use this feature, you must be comfortable storing your Test Rail credentials in plaintext on your computer. Lastly, it is enabled when the config file has been properly set up, and the `-r` flag has been added to your [command-line arguments](https://github.com/mozilla/iris/wiki/Command-Line-Arguments:-Quick-Start).
+   * Iris can be made to [report results to an email address](https://github.com/mozilla/iris_old/wiki/Generating-email-reports).
+   * Test cases in Iris are mapped to Test Rail IDs. To configure Iris to create and update a Test Rail run, edit the `config.ini` file in the root of the Iris repo and search for the section `[Test_rail]`. Enter in your own username, password, and URL. Please note that this is your personal, private information, and as such, this file is not intended to be put in a public repo. To use this feature, you must be comfortable storing your Test Rail credentials in plaintext on your computer. Lastly, it is enabled when the config file has been properly set up, and the `-r` flag has been added to your [command-line arguments](https://github.com/mozilla/iris_old/wiki/Command-Line-Arguments:-Quick-Start).
 
 <hr>
 
 ### **Iris and virtualized environments**
    * Iris may be used in a desktop virtual machine, such as VMware or VirtualBox. However, due to various issues with screen resolution, video drivers, key handling, and font sizes, the behavior can be unpredictable. It is not recommended for this reason. However, we are exploring solutions, and when we establish a standard configuration, we will provide details.
-   * Iris is not currently able to be used in other types of virtualized environments, such as Docker images or some CI systems, due to issues with virtual screens and keyboards. If you are able to make this work, please [get in touch](https://github.com/mozilla/iris/wiki/Contributions) and share your success story.
+   * Iris is not currently able to be used in other types of virtualized environments, such as Docker images or some CI systems, due to issues with virtual screens and keyboards. If you are able to make this work, please [get in touch](https://github.com/mozilla/iris_old/wiki/Contributions) and share your success story.
 
 <hr>
 
@@ -51,6 +51,6 @@ When filing an issue be sure to include:
 
 If you see a massive amount of recurring failures please just file a single issue.
 
-If your issue impacts a specific [project](https://github.com/mozilla/iris/projects) (eg. Deploy: Release QA) please make sure you tag that project. 
+If your issue impacts a specific [project](https://github.com/mozilla/iris_old/projects) (eg. Deploy: Release QA) please make sure you tag that project. 
 
 **If ever in doubt, please either [email us](mailto:ahughes@mozilla.com,twalker@mozilla.com) or find us in the [#qa-automation](https://mozilla.slack.com/messages/C8U8VBWTU) channel on mozilla.slack.com**
