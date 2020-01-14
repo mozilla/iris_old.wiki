@@ -3,10 +3,10 @@ Iris includes many classes and functions available to help make test case writin
 <hr>
 
 ### **Functions**
-   * An [alphabetized list](https://mozilla.github.io/iris/namespacemembers.html) of available functions. These range from simple keyboard shortcuts to executing more complex Firefox UI functionality.
+   * An [alphabetized list](https://mozilla.github.io/iris_old/namespacemembers.html) of available functions. These range from simple keyboard shortcuts to executing more complex Firefox UI functionality.
 
 <hr>
 
 ### **Classes**
-   * Iris has [core APIs](https://mozilla.github.io/iris/namespaceiris_1_1api_1_1core.html) that are essential for test case development. These are the fundamental Iris tools at your disposal.
-   * A subset of the above are dedicated to [Firefox UI](https://mozilla.github.io/iris/namespaceiris_1_1api_1_1core_1_1firefox__ui.html). This is a continuously expanding group of APIs implemented specifically to help with centralizing elements of the Firefox user interface.
+   * Iris has [core APIs](https://mozilla.github.io/iris_old/namespaceiris_1_1api_1_1core.html) that are essential for test case development. These are the fundamental Iris tools at your disposal.
+   * A subset of the above are dedicated to [Firefox UI](https://mozilla.github.io/iris_old/namespaceiris_1_1api_1_1core_1_1firefox__ui.html). This is a continuously expanding group of APIs implemented specifically to help with centralizing elements of the Firefox user interface.
